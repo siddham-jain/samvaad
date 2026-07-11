@@ -1,0 +1,10 @@
+# medkit backend — FastAPI server (Gemini stack).
+# Mints Gemini Live ephemeral tokens for the browser, and runs the
+# structured grading + triage calls. No Anthropic/LiveKit/Deepgram/Cartesia.
+
+fastapi==0.136.1
+uvicorn==0.46.0
+pydantic==2.13.3
+google-genai>=1.33.0
+httpx==0.28.1
+slowapi==0.1.9
